@@ -1,0 +1,42 @@
+# {{ report.title }}
+
+**Created:** {{ report.created_on }}
+
+## Executive Summary
+{{ report.executive_summary }}
+
+## Key Findings
+{% for finding in report.key_findings %}
+- {{ finding }}
+{% endfor %}
+
+## Risks
+{% for risk in report.risks %}
+- {{ risk }}
+{% endfor %}
+
+## Opportunities
+{% for opportunity in report.opportunities %}
+- {{ opportunity }}
+{% endfor %}
+
+## Claim-to-Source Map
+{% for claim in report.claims %}
+### {{ claim.statement }}
+- Claim ID: `{{ claim.claim_id }}`
+- Status: `{{ claim.status }}`
+- Evidence Source IDs: {% if claim.evidence_source_ids %}{{ claim.evidence_source_ids | join(", ") }}{% else %}None{% endif %}
+- Analyst Rationale: {{ claim.rationale }}
+
+{% endfor %}
+## Source Register
+{% for source in report.sources %}
+### {{ source.title }}
+- Source ID: `{{ source.source_id }}`
+- Publisher: {{ source.publisher }}
+- Published: {{ source.published_on }}
+- URL: {{ source.url }}
+- Topics: {{ source.topics | join(", ") }}
+- Excerpt: {{ source.excerpt }}
+
+{% endfor %}

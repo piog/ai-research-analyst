@@ -1,0 +1,47 @@
+[
+  {
+    "source_id": "src-openai-rag-evals",
+    "title": "Building Evaluation Loops for Enterprise RAG",
+    "url": "https://example.com/openai-rag-evals",
+    "publisher": "OpenAI Engineering Blog",
+    "published_on": "2026-02-14",
+    "excerpt": "Teams are investing in grounded retrieval, offline evaluation, and scoped orchestration to stabilize production RAG quality.",
+    "topics": ["RAG", "Evaluation", "Enterprise AI"]
+  },
+  {
+    "source_id": "src-anthropic-agent-ops",
+    "title": "Operational Patterns for AI Agents in Regulated Environments",
+    "url": "https://example.com/anthropic-agent-ops",
+    "publisher": "Anthropic Research",
+    "published_on": "2026-01-30",
+    "excerpt": "Successful deployments define bounded workflows, approval gates, and human escalation paths instead of broad autonomy.",
+    "topics": ["Agents", "Governance", "Enterprise AI"]
+  },
+  {
+    "source_id": "src-mckinsey-genai-state",
+    "title": "The State of GenAI Delivery in Large Enterprises",
+    "url": "https://example.com/mckinsey-genai-state",
+    "publisher": "McKinsey",
+    "published_on": "2026-02-03",
+    "excerpt": "Value capture is strongest where AI initiatives are embedded in measurable workflows and backed by platform teams.",
+    "topics": ["Strategy", "Operating Model", "Enterprise AI"]
+  },
+  {
+    "source_id": "src-langchain-rag",
+    "title": "RAG Application Design Patterns for Analyst Workflows",
+    "url": "https://example.com/langchain-rag",
+    "publisher": "LangChain",
+    "published_on": "2026-02-10",
+    "excerpt": "Analyst-facing applications benefit from retrieval transparency, source citation, and iterative refinement over one-shot answers.",
+    "topics": ["RAG", "Analyst Tools", "Workflow"]
+  },
+  {
+    "source_id": "src-langchain-rag-duplicate",
+    "title": "RAG Application Design Patterns for Analyst Workflows",
+    "url": "https://example.com/langchain-rag-repost",
+    "publisher": "LangChain",
+    "published_on": "2026-02-11",
+    "excerpt": "A republished version of the same design-pattern article appears in a partner content feed.",
+    "topics": ["RAG", "Analyst Tools", "Workflow"]
+  }
+]
